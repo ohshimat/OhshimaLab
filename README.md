@@ -2,6 +2,11 @@
 
 立命館大学 映像学部 大島研究室（Embodied Sphere Laboratory）のウェブサイトです。[公開サイト](https://ohshimat.github.io/OhshimaLab/)
 
+## 研究の歩みとプロジェクト
+
+- 研究の歩み · [日本語](https://ohshimat.github.io/OhshimaLab/ja/research-heritage/) · [English](https://ohshimat.github.io/OhshimaLab/en/research-heritage/) · [Français](https://ohshimat.github.io/OhshimaLab/fr/research-heritage/)
+- 研究プロジェクト · [日本語](https://ohshimat.github.io/OhshimaLab/ja/projects/) · [English](https://ohshimat.github.io/OhshimaLab/en/projects/) · [Français](https://ohshimat.github.io/OhshimaLab/fr/projects/)
+
 ## インタラクティブなサイトマップ
 
 [日本語](https://ohshimat.github.io/OhshimaLab/ja/sitemap/) · [English](https://ohshimat.github.io/OhshimaLab/en/sitemap/) · [Français](https://ohshimat.github.io/OhshimaLab/fr/sitemap/)
