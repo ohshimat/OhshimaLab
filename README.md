@@ -6,6 +6,7 @@
 
 - 研究の歩み · [日本語](https://ohshimat.github.io/OhshimaLab/ja/research-heritage/) · [English](https://ohshimat.github.io/OhshimaLab/en/research-heritage/) · [Français](https://ohshimat.github.io/OhshimaLab/fr/research-heritage/)
 - 研究プロジェクト · [日本語](https://ohshimat.github.io/OhshimaLab/ja/projects/) · [English](https://ohshimat.github.io/OhshimaLab/en/projects/) · [Français](https://ohshimat.github.io/OhshimaLab/fr/projects/)
+- 身体圏研究 · [日本語](https://ohshimat.github.io/OhshimaLab/ja/body-sphere-research/) · [English](https://ohshimat.github.io/OhshimaLab/en/body-sphere-research/) · [Français](https://ohshimat.github.io/OhshimaLab/fr/body-sphere-research/)
 
 ## インタラクティブなサイトマップ
 
